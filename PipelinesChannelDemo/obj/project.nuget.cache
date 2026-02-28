@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "GUNOF7vmUbQ=",
+  "success": true,
+  "projectFilePath": "D:\\Repository\\PipelinesChannelDemo\\PipelinesChannelDemo\\PipelinesChannelDemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kiven.MSI\\.nuget\\packages\\system.io.pipelines\\10.0.3\\system.io.pipelines.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

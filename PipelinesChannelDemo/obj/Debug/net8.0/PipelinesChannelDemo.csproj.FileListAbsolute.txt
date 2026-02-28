@@ -1,0 +1,17 @@
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\obj\Debug\net8.0\PipelinesChannelDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\obj\Debug\net8.0\PipelinesChannelDemo.AssemblyInfoInputs.cache
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\obj\Debug\net8.0\PipelinesChannelDemo.AssemblyInfo.cs
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\obj\Debug\net8.0\PipelinesChannelDemo.csproj.CoreCompileInputs.cache
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\bin\Debug\net8.0\PipelinesChannelDemo.exe
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\bin\Debug\net8.0\PipelinesChannelDemo.deps.json
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\bin\Debug\net8.0\PipelinesChannelDemo.runtimeconfig.json
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\bin\Debug\net8.0\PipelinesChannelDemo.dll
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\bin\Debug\net8.0\PipelinesChannelDemo.pdb
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\bin\Debug\net8.0\System.IO.Pipelines.dll
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\obj\Debug\net8.0\PipelinesChannelDemo.csproj.AssemblyReference.cache
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\obj\Debug\net8.0\Pipeline.845111DD.Up2Date
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\obj\Debug\net8.0\PipelinesChannelDemo.dll
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\obj\Debug\net8.0\refint\PipelinesChannelDemo.dll
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\obj\Debug\net8.0\PipelinesChannelDemo.pdb
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\obj\Debug\net8.0\PipelinesChannelDemo.genruntimeconfig.cache
+D:\Repository\PipelinesChannelDemo\PipelinesChannelDemo\obj\Debug\net8.0\ref\PipelinesChannelDemo.dll
